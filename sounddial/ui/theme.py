@@ -1,0 +1,18 @@
+# SoundDial color theme
+BG = "#111114"
+BG_LIGHT = "#1a1a1f"
+BG_CARD = "#1e1e24"
+BORDER = "#2a2a32"
+TEXT_PRIMARY = "#e8e8ec"
+TEXT_DIM = "#6b6b78"
+TEXT_MUTED = "#45454f"
+ACCENT = "#c8432e"
+GREEN = "#3ddc84"
+GREEN_DIM = "#2a9d5e"
+ORANGE = "#f5a623"
+RED = "#e04545"
+KNOB_BG = "#222228"
+KNOB_INNER = "#2c2c34"
+KNOB_RING = "#333340"
+
+FONT = "Helvetica Neue"
